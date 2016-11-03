@@ -9,8 +9,8 @@ SQL Toolkit is an extension for [Team Foundation Server](https://www.visualstudi
 SQL Toolkit provides a number of build and release tasks that will do the following:
 
 * [Run a SQL Command](https://github.com/crimdon/SQLToolkit/wiki/Run-a-SQL-Command)
-* Run a SQL Script from a repository
-* Run all SQL Scripts found in a specified folder in a repository
-* Run a Stored Procedure on a SQL Server
-* Perform a SQL Backup
-* Execute a DACPAC against a SQL Database
+* Run a Single SQL Script(https://github.com/crimdon/SQLToolkit/wiki/Run-a-Single-SQL-Script)
+* Run SQL Scripts(https://github.com/crimdon/SQLToolkit/wiki/Run-SQL-Scripts)
+* Run a SQL Stored Procedure(https://github.com/crimdon/SQLToolkit/wiki/Run-a-SQL-Stored-Procedure)
+* Backup a SQL Database(https://github.com/crimdon/SQLToolkit/wiki/Backup-a-SQL-Database)
+* Run a DACPAC File(https://github.com/crimdon/SQLToolkit/wiki/Run-a-DACPAC-File)
